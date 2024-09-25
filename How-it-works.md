@@ -1,0 +1,3 @@
+There are 2 account instances for managing https://github.com/ubiquity/devpool-directory:
+1. https://github.com/ubiquity-devpool: github account with the "owner" role [used](https://github.com/ubiquity/devpool-directory/blob/32f312e2b72fd15b447ab13264b85f3a0f1c342e/.github/workflows/sync-issues.yml#L54) for deleting unauthorized github issues
+2. https://github.com/apps/devpool-directory-superintendent: github app [used](https://github.com/ubiquity/devpool-directory/blob/32f312e2b72fd15b447ab13264b85f3a0f1c342e/.github/workflows/sync-issues.yml#L44) for opening and closing github issues
